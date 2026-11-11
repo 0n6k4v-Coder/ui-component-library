@@ -67,3 +67,5 @@ Keep component-specific implementation guidance in each component's own document
 - https://superai.aiat.or.th/2024/
 - https://elevenlabs.io/
 - https://www.magnific.com/
+- https://paxalabs.com/
+- https://www.nutanix.com/
