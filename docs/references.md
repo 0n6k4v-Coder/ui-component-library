@@ -69,3 +69,5 @@ Keep component-specific implementation guidance in each component's own document
 - https://www.magnific.com/
 - https://paxalabs.com/
 - https://www.nutanix.com/
+- https://portal.spotify.com/
+- https://learn.mit.edu/
