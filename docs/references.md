@@ -72,3 +72,25 @@ Keep component-specific implementation guidance in each component's own document
 - https://portal.spotify.com/
 - https://learn.mit.edu/
 - https://restcountries.com/
+
+---
+
+Portfolio
+
+- https://www.zarazhang.com/
+- https://amonuszq.com/
+- https://www.anushriya.com/
+- https://somkene.com/
+- https://balogunridwan.com/
+- https://alexwu.info/
+- http://creative-whakee.pxxl.pro/
+- https://ambershen.world/
+- https://prerna-mishra.com/
+- https://wowww.art/
+- https://www.danizer.es/
+
+---
+
+SAAS
+
+- https://www.pomelo.app/
